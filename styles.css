@@ -69,8 +69,10 @@ form {
 }
 
 .button {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   min-height: 3rem;
   padding: 0.625rem 1rem;
   border: 1px solid var(--border);
@@ -82,6 +84,12 @@ form {
   text-align: center;
   text-decoration: none;
   cursor: pointer;
+}
+
+.button-icon {
+  flex: none;
+  width: 1.125em;
+  height: 1.125em;
 }
 
 .button:hover {
