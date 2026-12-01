@@ -34,8 +34,8 @@ body {
 
 .portrait {
   display: block;
-  width: 6.5rem;
-  height: 6.5rem;
+  width: 8rem;
+  height: 8rem;
   margin: 0 auto 1.125rem;
   border: 3px solid #edf2f8;
   border-radius: 50%;
